@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("theme-mytripbot.css");
+@import url("boxicons/css/boxicons.min.css");
+
+@layer base {
+  :root {
+    --background: #f8fafc;
+    --foreground: #1e293b;
+    --card: #fff7ed;
+    --card-foreground: #1e293b;
+    --popover: #fff7ed;
+    --popover-foreground: #1e293b;
+    --primary: #14b8a6;
+    --primary-light: #2dd4bf;
+    --primary-foreground: #fff;
+    --secondary: #fbbf24;
+    --secondary-foreground: #1e293b;
+    --muted: #e0e7ef;
+    --muted-foreground: #64748b;
+    --accent: #fbbf24;
+    --accent-foreground: #fff;
+    --destructive: #ef4444;
+    --destructive-foreground: #fff;
+    --border: #e0e7ef;
+    --input: #e0e7ef;
+    --ring: #14b8a6;
+    --chart-1: #fbbf24;
+    --chart-2: #14b8a6;
+    --chart-3: #6366f1;
+    --chart-4: #f472b6;
+    --chart-5: #f87171;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.logo {
+  height: 30px;
+}
